@@ -1,0 +1,32 @@
+╭──────────────────────────────────────────────────────────────╮
+│                                                              │
+│ █▀█ ▄▀█   Ruthvik Anne                                       │
+│ █▀▄ █▀█   Software developer · Systems architect · Student   │
+│                                                              │
+│ where    Vijayawada, India                                   │
+│ studying B.Tech CSE, 2025–2029                               │
+│ open to  internships, research collaborations, product work  │
+├─ numbers ────────────────────────────────────────────────────┤
+│ commits  782                                                 │
+│ PRs      156 merged of 252 opened                            │
+│ code     250K+ lines in checkouts (incl. teammates)          │
+│ repos    36                                                  │
+│ counted 13 Nov 2026; static, will go stale                   │
+├─ selected work ──────────────────────────────────────────────┤
+│ AWAN     sovereign, air-gapped AI platform (active)          │
+│ NEXUS    multi-agent AI system (active)                      │
+│ Armo     AI-assisted OS for legal advocates (MVP design)     │
+│ Dawn     runtime substrate (specs & contracts)               │
+│ Kernel-C training datasets for kernel-level C (live)         │
+│ PyPI     prompt-complexity-analyzer (published)              │
+├─ stack ──────────────────────────────────────────────────────┤
+│ C# · TypeScript · Python · Next.js · FastAPI · PostgreSQL    │
+│ Systems architecture · Security · Causal inference           │
+├─ find me ────────────────────────────────────────────────────┤
+│ web      ruthvik-anne.github.io/Personal_Site/               │
+│ github   github.com/Ruthvik-Anne                             │
+│ hf       huggingface.co/ruthvikanne                          │
+│ email    anneruthvik9@gmail.com                              │
+│                                                              │
+│ curl -L ruthvik-anne.github.io/Personal_Site/me              │
+╰──────────────────────────────────────────────────────────────╯
